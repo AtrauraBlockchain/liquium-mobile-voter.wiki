@@ -3,7 +3,7 @@ First of all you have to download this repository to your computer.
 With your console (terminal) you can do this by simply calling this command:
 
 ```
-git clone git@github.com:AtrauraBlockchain/liquium-mobile.git
+git clone git@github.com:AtrauraBlockchain/liquium-mobile-voter.git
 ```
 
 When the download is completed, you have to enter to the app's directory with the following command:
