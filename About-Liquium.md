@@ -25,6 +25,3 @@ Liquium is formed by 4 key elements:
 - [Node.js server as an Ethereum gateway](https://github.com/AtrauraBlockchain/liquium-api).
 
 If you need more information about them, we include a README.md for every one of this components.
-
-### Can I give a try?
-Of course you can! We'll upload some tutorials on how to set your own polling system soon.
