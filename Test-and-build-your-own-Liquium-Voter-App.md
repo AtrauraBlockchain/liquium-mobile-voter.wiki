@@ -9,7 +9,7 @@ git clone git@github.com:AtrauraBlockchain/liquium-mobile-voter.git
 When the download is completed, you have to enter to the app's directory with the following command:
 
 ```
-cd liquium mobile
+cd liquium-mobile-voter
 ```
 
 Then, you're ready to build your develop version of the app using the following commands:
