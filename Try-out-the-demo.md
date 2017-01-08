@@ -1,4 +1,4 @@
-# Play store demo
+# Play Store demo
 
 You can download the Android demo at the [Google Play Store](https://play.google.com/store/apps/details?id=com.atraurablockchain.liquium).
 
