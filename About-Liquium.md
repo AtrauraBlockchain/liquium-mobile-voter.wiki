@@ -17,7 +17,7 @@ Ethereum is an open source public blockchain-based distributed computing platfor
 You can read more about Ethereum at [Wikipedia](https://en.wikipedia.org/wiki/Ethereum) and at the official Ethereum [webpage](https://ethereum.org/).
 
 ### Which elements form Liquium?
-Liquium is formed by 4 key elements:
+Liquium is formed by 5 key elements:
 - [Ethereum Smart Contracts](https://github.com/AtrauraBlockchain/liquium-contracts).
 - [Ionic App for Voters](https://github.com/AtrauraBlockchain/liquium-mobile-voter).
 - [Ionic App for Delegates](https://github.com/AtrauraBlockchain/liquium-mobile-delegate).
